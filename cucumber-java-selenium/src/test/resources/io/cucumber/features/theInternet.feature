@@ -5,7 +5,7 @@ Feature: The Internet
   Scenario: Homepage has a list of links to Expected examples
     Given the page under test is 'https://the-internet.herokuapp.com'
     And an example Home Page step
-    And add other steps
+    And I validate the homepage links are correct
 
 #  @TEST_TI_0001
 #  Scenario: Basic Auth allows validated access
@@ -17,4 +17,4 @@ Feature: The Internet
 #  @TEST_TI_0001
 #  Scenario: Sortable Data Tables - Example 1 displays the expected 4 results
 #    Given the page under test is 'Sortable Data Tables'
-#    And add other steps
+     And I validate the table displays expected results
